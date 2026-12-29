@@ -1,0 +1,13 @@
+*.out
+*.err
+logs/
+__pycache__/
+*.pt
+*.bin
+*.safetensors
+*.faiss
+*.npy
+*.pkl
+hf_cache/
+env*/
+*.bak

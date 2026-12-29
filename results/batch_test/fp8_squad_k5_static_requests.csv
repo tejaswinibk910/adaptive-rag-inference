@@ -1,0 +1,193 @@
+batch,qid,latency_ms,gen_tokens,recall,em,f1,contains,gold
+1,56e0c0c7231d4119001ac375,104.23302464187145,3,1.0,1.0,1.0,1.0,Dane || Dane || Dane
+1,572ffabf04bcaa1900d76f9f,37.16452978551388,3,1.0,0.0,0.0,0.0,Muslims || Muslims
+1,5730a0778ab72b1400f9c60e,51.77842080593109,7,1.0,1.0,1.0,1.0,orientalism and tropicality || orientalism and tropicality || orientalism and tropicality || orientalism and tropicality || orientalism and tropicality.
+1,56e748a200c9c71400d76f38,30.739713460206985,3,1.0,1.0,1.0,1.0,numeracy || numeracy || numeracy
+1,572fdb17b2c2fd1400568521,69.0002478659153,9,0.0,0.0,0.15384615384615385,0.0,Mental Health (Care and Treatment) (Scotland) Act 2003 || Mental Health (Care and Treatment) (Scotland) Act 2003 || Mental Health (Care and Treatment) (Scotland) Act 2003
+1,5725e36f89a1e219009ac038,42.74011589586735,3,0.0,1.0,1.0,1.0,Gemini || all-Gemini veteran || Gemini || all-Gemini veteran crew || Gemini
+1,5730ab288ab72b1400f9c657,53.27107384800911,6,1.0,1.0,1.0,1.0,Albert C. Outler || Albert C. Outler
+1,572648ed5951b619008f6f04,48.15308377146721,3,1.0,0.0,0.0,0.0,northwestern Russia || Russia || Russia
+1,5733a32bd058e614000b5f34,43.480126187205315,3,1.0,1.0,1.0,1.0,twice || twice || twice
+1,57293f353f37b3190047819c,73.0640348047018,9,1.0,1.0,1.0,1.0,does not faithfully summarize the full WGI report || understates the uncertainty associated with climate models || does not faithfully summarize the full WGI report
+1,56d6f2960d65d21400198289,42.237186804413795,3,1.0,1.0,1.0,1.0,45 || 45 || 45
+1,5728e07e3acd2414000e00e9,57.11483024060726,8,1.0,1.0,1.0,1.0,disobedience of laws || Non-revolutionary civil disobedience || Non-revolutionary civil disobedience || Non-revolutionary || cultural revolution
+1,5710e9f8a58dae1900cd6b33,46.022504568099976,4,0.0,0.0,0.0,0.0,Spanish || Spanish || Spanish
+1,572fe1d404bcaa1900d76e3b,62.960680574178696,9,1.0,0.0,0.8,1.0,"1,230 km || 1,230 km (760 mi) || 1,230 km || 1,230 km"
+1,56f88025aef237190062611e,56.30367621779442,7,1.0,0.0,0.8571428571428571,1.0,early Lutheran hymnals || hymnals || early Lutheran hymnals
+1,57378b141c4567190057449f,45.67350819706917,4,1.0,1.0,1.0,1.0,general relativity || general relativity || general relativity || general relativity
+1,571ce9bddd7acb1400e4c1a2,72.91106320917606,12,1.0,0.0,0.11764705882352941,0.0,special training || special training || special training to ensure that ignition sources are minimized || special training || special training
+1,572847dd4b864d19001648bd,54.67059835791588,5,1.0,1.0,1.0,1.0,Betty Meggers || Betty Meggers || Betty Meggers
+1,56f8ac579e9bad19000a02bc,54.22652140259743,6,1.0,0.0,0.7499999999999999,1.0,"holds Luther accountable || Luther || one of the worst mistakes Luther made,"
+1,572750df5951b619008f882f,54.109690710902214,6,1.0,0.0,0.8571428571428571,1.0,Education Service Contracting || Education Service Contracting || Education Service Contracting
+1,56e765ba00c9c71400d770a5,50.14666169881821,8,1.0,1.0,1.0,1.0,interacting and working directly with students || more time interacting and working directly with students || interacting and working directly with students
+1,57264865dd62a815002e8064,64.7333525121212,7,1.0,0.0,0.5714285714285715,1.0,very similar || very similar || very similar || very similar
+1,5733e5a14776f4190066145b,56.53264373540878,5,1.0,1.0,1.0,1.0,1749 || 1749 || 1749 || 1749 || 1749
+1,56e1127bcd28a01900c67549,46.89941555261612,7,1.0,0.0,0.0,0.0,Belgrade || Belgrade || Belgrade
+1,572973ccaf94a219006aa44a,75.50646923482418,12,1.0,0.0,0.9473684210526316,1.0,infected cells seal themselves off and undergo programmed cell death || programmed cell death || infected cells seal themselves off and undergo programmed cell death
+1,572869b84b864d19001649b1,34.53383594751358,2,1.0,1.0,1.0,1.0,"three, later four || four || three"
+1,56e11a16cd28a01900c675b8,52.01003514230251,5,1.0,1.0,1.0,1.0,headwaiter || the headwaiter || the headwaiter
+1,5726afeb708984140094cdda,56.805580854415894,5,1.0,0.0,0.6666666666666666,1.0,South Kensington || South Kensington || South Kensington
+1,5727f5622ca10214002d9a46,54.76466007530689,6,0.0,0.0,0.16666666666666666,0.0,Doctor Who: More Than 30 Years in the TARDIS || Doctor Who: More Than 30 Years in the TARDIS || Doctor Who: More Than 30 Years in the TARDIS
+1,57266c015951b619008f7238,63.695307821035385,9,1.0,0.0,0.6666666666666666,1.0,stratigraphic correlation || stratigraphic || stratigraphic || stratigraphic
+1,57332442d058e614000b5721,55.32276816666126,7,1.0,1.0,1.0,1.0,belonging to Warsz || belonging to Warsz || belonging to Warsz
+1,5730cc2cb54a4f140068cc66,41.09104722738266,3,1.0,1.0,1.0,1.0,one hundred || one hundred colleges and universities || around one hundred
+1,572a20816aef0514001552e8,82.44971558451653,14,1.0,0.0,0.8,1.0,when they improve society as a whole || when they improve society as a whole || when they improve society as a whole
+1,56f8507fa6d7ea1400e1754d,51.61893926560879,6,0.0,0.0,0.0,0.0,God || God || God
+1,57299326af94a219006aa518,41.56213440001011,3,1.0,1.0,1.0,1.0,hash tables || hash tables || hash tables and pseudorandom number generators || hash tables and pseudorandom number generators
+1,5726a00d708984140094cc28,59.39877964556217,6,1.0,1.0,1.0,1.0,his sons and grandsons || sons and grandsons || his sons and grandsons.
+1,57302e45947a6a140053d22f,105.34040443599224,20,1.0,0.0,0.0,0.0,7th century || the 7th century || 7th century
+1,57111992b654c5140001fb46,50.64657889306545,4,1.0,1.0,1.0,1.0,Shoreditch || Shoreditch || Shoreditch
+1,56e0c2307aa994140058e6e0,41.02582670748234,4,1.0,1.0,1.0,1.0,cholera || cholera || cholera
+1,572827fc3acd2414000df5bd,52.99650505185127,6,0.0,0.0,0.0,0.0,females || females || females
+1,57273a465951b619008f8702,53.141072392463684,7,1.0,0.0,0.5,0.0,"planning,[citation needed] design, and financing || planning,[citation needed] design, and financing || planning,[citation needed] design, and financing and continues until the project is built"
+1,56d7253b0d65d214001983d5,47.96499386429787,5,1.0,1.0,1.0,1.0,Marlee Matlin || Marlee Matlin || Marlee Matlin
+1,56d6f2000d65d2140019827e,49.359068274497986,5,1.0,1.0,1.0,1.0,1978 || 1978 || 1978
+1,5728ebcb3acd2414000e01d9,58.01686272025108,7,1.0,1.0,1.0,1.0,whether or not to plead guilty || whether or not to plead guilty || whether or not to plead guilty || whether or not to plead guilty || whether or not to plead guilty. || whether or not to plead guilty.
+1,57269e8a5951b619008f77f8,76.05014555156231,12,1.0,0.0,0.14285714285714285,0.0,a substantial portion of Central Asia and China || substantial portion of Central Asia and China || a substantial portion of Central Asia and China
+1,572fbfa504bcaa1900d76c77,41.057758033275604,3,1.0,1.0,1.0,1.0,the Official Report || the Official Report || the Official Report
+1,571c9074dd7acb1400e4c102,43.062640354037285,3,1.0,1.0,1.0,1.0,lung tissue || lung tissue || lung tissue || lung || lung tissue
+1,5730aeba069b531400832243,38.41482289135456,2,1.0,1.0,1.0,1.0,conversion || conversion || conversion
+1,57335ddbd058e614000b5931,68.76556761562824,10,1.0,0.0,0.7272727272727273,1.0,valleys || valleys and ground depressions || valleys
+1,572fe393947a6a140053cdbe,47.84982651472092,5,1.0,1.0,1.0,1.0,canalisation projects || canalisation projects || from the river's natural course due to number of canalisation projects completed in the 19th and 20th century || canalisation projects || canalisation projects
+1,5727ec062ca10214002d99b8,68.53444874286652,10,1.0,1.0,1.0,1.0,business is chronically understaffed || their business is chronically understaffed || chronically understaffed
+1,572650325951b619008f6fab,45.7487590610981,5,1.0,1.0,1.0,1.0,congresses and presidents || congresses and presidents || congresses and presidents || congresses and presidents || congresses and presidents
+1,57283db6ff5b5019007d9fbd,48.30463416874409,5,0.0,0.0,0.0,0.0,Chicago's physics department || Chicago's physics department || Chicago's physics department || Chicago's physics department
+1,56d99179dc89441400fdb570,42.47388057410717,3,1.0,1.0,1.0,1.0,John Fox || John Fox || John Fox
+1,57267ca75951b619008f746b,55.62085285782814,5,1.0,1.0,1.0,1.0,1948 || 1948 || 1948
+1,56f87e95aef237190062610c,49.36360940337181,5,1.0,1.0,1.0,1.0,prayer for grace || grace || prayer for grace
+1,572fac17947a6a140053cb55,60.41309796273708,8,1.0,1.0,1.0,1.0,Scotland Act 1998 || Scotland Act 1998 || Scotland Act
+1,57111380a58dae1900cd6bd6,55.622365325689316,7,1.0,1.0,1.0,1.0,Jacques Lefevre || Jacques Lefevre || Jacques Lefevre
+1,5726bc505951b619008f7c7a,49.31673780083656,5,1.0,1.0,1.0,1.0,2006 || 2006 || 2006
+1,573166ede6313a140071cef2,51.90187506377697,4,1.0,1.0,1.0,1.0,Warszawa || Warszawa || Warszawa
+1,572989846aef051400154fc3,53.12846601009369,6,1.0,0.0,0.888888888888889,1.0,exceeds any given number || exceeds any given number || exceeds any given number || exceeds any given number
+1,56d728a10d65d21400198413,45.60520872473717,4,1.0,0.0,0.6666666666666666,1.0,18 || 18 || 22-yard
+1,56e7673a37bdd419002c3f55,40.184468030929565,2,0.0,0.0,0.0,0.0,United States || United States || United States
+1,56e10e73cd28a01900c674ed,40.570929646492004,3,1.0,1.0,1.0,1.0,infantry || infantry || infantry
+16,56e0c0c7231d4119001ac375,354.28847931325436,3,1.0,1.0,1.0,1.0,Dane || Dane || Dane
+16,572ffabf04bcaa1900d76f9f,354.28847931325436,3,1.0,0.0,0.0,0.0,Muslims || Muslims
+16,5730a0778ab72b1400f9c60e,354.28847931325436,7,1.0,1.0,1.0,1.0,orientalism and tropicality || orientalism and tropicality || orientalism and tropicality || orientalism and tropicality || orientalism and tropicality.
+16,56e748a200c9c71400d76f38,354.28847931325436,3,1.0,1.0,1.0,1.0,numeracy || numeracy || numeracy
+16,572fdb17b2c2fd1400568521,354.28847931325436,9,0.0,0.0,0.15384615384615385,0.0,Mental Health (Care and Treatment) (Scotland) Act 2003 || Mental Health (Care and Treatment) (Scotland) Act 2003 || Mental Health (Care and Treatment) (Scotland) Act 2003
+16,5725e36f89a1e219009ac038,354.28847931325436,3,0.0,1.0,1.0,1.0,Gemini || all-Gemini veteran || Gemini || all-Gemini veteran crew || Gemini
+16,5730ab288ab72b1400f9c657,354.28847931325436,6,1.0,1.0,1.0,1.0,Albert C. Outler || Albert C. Outler
+16,572648ed5951b619008f6f04,354.28847931325436,3,1.0,0.0,0.0,0.0,northwestern Russia || Russia || Russia
+16,5733a32bd058e614000b5f34,354.28847931325436,3,1.0,1.0,1.0,1.0,twice || twice || twice
+16,57293f353f37b3190047819c,354.28847931325436,9,1.0,1.0,1.0,1.0,does not faithfully summarize the full WGI report || understates the uncertainty associated with climate models || does not faithfully summarize the full WGI report
+16,56d6f2960d65d21400198289,354.28847931325436,3,1.0,1.0,1.0,1.0,45 || 45 || 45
+16,5728e07e3acd2414000e00e9,354.28847931325436,8,1.0,1.0,1.0,1.0,disobedience of laws || Non-revolutionary civil disobedience || Non-revolutionary civil disobedience || Non-revolutionary || cultural revolution
+16,5710e9f8a58dae1900cd6b33,354.28847931325436,4,0.0,0.0,0.0,0.0,Spanish || Spanish || Spanish
+16,572fe1d404bcaa1900d76e3b,354.28847931325436,9,1.0,0.0,0.8,1.0,"1,230 km || 1,230 km (760 mi) || 1,230 km || 1,230 km"
+16,56f88025aef237190062611e,354.28847931325436,7,1.0,0.0,0.8571428571428571,1.0,early Lutheran hymnals || hymnals || early Lutheran hymnals
+16,57378b141c4567190057449f,354.28847931325436,4,1.0,1.0,1.0,1.0,general relativity || general relativity || general relativity || general relativity
+16,571ce9bddd7acb1400e4c1a2,360.3147715330124,12,1.0,0.0,0.11764705882352941,0.0,special training || special training || special training to ensure that ignition sources are minimized || special training || special training
+16,572847dd4b864d19001648bd,360.3147715330124,5,1.0,1.0,1.0,1.0,Betty Meggers || Betty Meggers || Betty Meggers
+16,56f8ac579e9bad19000a02bc,360.3147715330124,6,1.0,0.0,0.7499999999999999,1.0,"holds Luther accountable || Luther || one of the worst mistakes Luther made,"
+16,572750df5951b619008f882f,360.3147715330124,6,1.0,0.0,0.8571428571428571,1.0,Education Service Contracting || Education Service Contracting || Education Service Contracting
+16,56e765ba00c9c71400d770a5,360.3147715330124,8,1.0,1.0,1.0,1.0,interacting and working directly with students || more time interacting and working directly with students || interacting and working directly with students
+16,57264865dd62a815002e8064,360.3147715330124,7,1.0,0.0,0.5714285714285715,1.0,very similar || very similar || very similar || very similar
+16,5733e5a14776f4190066145b,360.3147715330124,5,1.0,1.0,1.0,1.0,1749 || 1749 || 1749 || 1749 || 1749
+16,56e1127bcd28a01900c67549,360.3147715330124,7,1.0,0.0,0.0,0.0,Belgrade || Belgrade || Belgrade
+16,572973ccaf94a219006aa44a,360.3147715330124,12,1.0,0.0,0.9473684210526316,1.0,infected cells seal themselves off and undergo programmed cell death || programmed cell death || infected cells seal themselves off and undergo programmed cell death
+16,572869b84b864d19001649b1,360.3147715330124,2,1.0,1.0,1.0,1.0,"three, later four || four || three"
+16,56e11a16cd28a01900c675b8,360.3147715330124,5,1.0,1.0,1.0,1.0,headwaiter || the headwaiter || the headwaiter
+16,5726afeb708984140094cdda,360.3147715330124,3,1.0,1.0,1.0,1.0,South Kensington || South Kensington || South Kensington
+16,5727f5622ca10214002d9a46,360.3147715330124,6,0.0,0.0,0.16666666666666666,0.0,Doctor Who: More Than 30 Years in the TARDIS || Doctor Who: More Than 30 Years in the TARDIS || Doctor Who: More Than 30 Years in the TARDIS
+16,57266c015951b619008f7238,360.3147715330124,9,1.0,0.0,0.6666666666666666,1.0,stratigraphic correlation || stratigraphic || stratigraphic || stratigraphic
+16,57332442d058e614000b5721,360.3147715330124,7,1.0,1.0,1.0,1.0,belonging to Warsz || belonging to Warsz || belonging to Warsz
+16,5730cc2cb54a4f140068cc66,360.3147715330124,3,1.0,1.0,1.0,1.0,one hundred || one hundred colleges and universities || around one hundred
+16,572a20816aef0514001552e8,377.5370065122843,14,1.0,0.0,0.6666666666666667,0.0,when they improve society as a whole || when they improve society as a whole || when they improve society as a whole
+16,56f8507fa6d7ea1400e1754d,377.5370065122843,6,0.0,0.0,0.0,0.0,God || God || God
+16,57299326af94a219006aa518,377.5370065122843,3,1.0,1.0,1.0,1.0,hash tables || hash tables || hash tables and pseudorandom number generators || hash tables and pseudorandom number generators
+16,5726a00d708984140094cc28,377.5370065122843,6,1.0,1.0,1.0,1.0,his sons and grandsons || sons and grandsons || his sons and grandsons.
+16,57302e45947a6a140053d22f,377.5370065122843,20,1.0,0.0,0.0,0.0,7th century || the 7th century || 7th century
+16,57111992b654c5140001fb46,377.5370065122843,4,1.0,1.0,1.0,1.0,Shoreditch || Shoreditch || Shoreditch
+16,56e0c2307aa994140058e6e0,377.5370065122843,4,1.0,1.0,1.0,1.0,cholera || cholera || cholera
+16,572827fc3acd2414000df5bd,377.5370065122843,6,0.0,0.0,0.0,0.0,females || females || females
+16,57273a465951b619008f8702,377.5370065122843,7,1.0,0.0,0.5,0.0,"planning,[citation needed] design, and financing || planning,[citation needed] design, and financing || planning,[citation needed] design, and financing and continues until the project is built"
+16,56d7253b0d65d214001983d5,377.5370065122843,5,1.0,1.0,1.0,1.0,Marlee Matlin || Marlee Matlin || Marlee Matlin
+16,56d6f2000d65d2140019827e,377.5370065122843,5,1.0,1.0,1.0,1.0,1978 || 1978 || 1978
+16,5728ebcb3acd2414000e01d9,377.5370065122843,7,1.0,1.0,1.0,1.0,whether or not to plead guilty || whether or not to plead guilty || whether or not to plead guilty || whether or not to plead guilty || whether or not to plead guilty. || whether or not to plead guilty.
+16,57269e8a5951b619008f77f8,377.5370065122843,12,1.0,0.0,0.14285714285714285,0.0,a substantial portion of Central Asia and China || substantial portion of Central Asia and China || a substantial portion of Central Asia and China
+16,572fbfa504bcaa1900d76c77,377.5370065122843,3,1.0,1.0,1.0,1.0,the Official Report || the Official Report || the Official Report
+16,571c9074dd7acb1400e4c102,377.5370065122843,3,1.0,1.0,1.0,1.0,lung tissue || lung tissue || lung tissue || lung || lung tissue
+16,5730aeba069b531400832243,377.5370065122843,2,1.0,1.0,1.0,1.0,conversion || conversion || conversion
+16,57335ddbd058e614000b5931,371.48831598460674,10,1.0,0.0,0.7272727272727273,1.0,valleys || valleys and ground depressions || valleys
+16,572fe393947a6a140053cdbe,371.48831598460674,5,1.0,1.0,1.0,1.0,canalisation projects || canalisation projects || from the river's natural course due to number of canalisation projects completed in the 19th and 20th century || canalisation projects || canalisation projects
+16,5727ec062ca10214002d99b8,371.48831598460674,10,1.0,1.0,1.0,1.0,business is chronically understaffed || their business is chronically understaffed || chronically understaffed
+16,572650325951b619008f6fab,371.48831598460674,5,1.0,1.0,1.0,1.0,congresses and presidents || congresses and presidents || congresses and presidents || congresses and presidents || congresses and presidents
+16,57283db6ff5b5019007d9fbd,371.48831598460674,5,0.0,0.0,0.0,0.0,Chicago's physics department || Chicago's physics department || Chicago's physics department || Chicago's physics department
+16,56d99179dc89441400fdb570,371.48831598460674,3,1.0,1.0,1.0,1.0,John Fox || John Fox || John Fox
+16,57267ca75951b619008f746b,371.48831598460674,5,1.0,1.0,1.0,1.0,1948 || 1948 || 1948
+16,56f87e95aef237190062610c,371.48831598460674,5,1.0,1.0,1.0,1.0,prayer for grace || grace || prayer for grace
+16,572fac17947a6a140053cb55,371.48831598460674,8,1.0,1.0,1.0,1.0,Scotland Act 1998 || Scotland Act 1998 || Scotland Act
+16,57111380a58dae1900cd6bd6,371.48831598460674,7,1.0,1.0,1.0,1.0,Jacques Lefevre || Jacques Lefevre || Jacques Lefevre
+16,5726bc505951b619008f7c7a,371.48831598460674,5,1.0,1.0,1.0,1.0,2006 || 2006 || 2006
+16,573166ede6313a140071cef2,371.48831598460674,4,1.0,1.0,1.0,1.0,Warszawa || Warszawa || Warszawa
+16,572989846aef051400154fc3,371.48831598460674,6,1.0,0.0,0.888888888888889,1.0,exceeds any given number || exceeds any given number || exceeds any given number || exceeds any given number
+16,56d728a10d65d21400198413,371.48831598460674,4,1.0,0.0,0.6666666666666666,1.0,18 || 18 || 22-yard
+16,56e7673a37bdd419002c3f55,371.48831598460674,2,0.0,0.0,0.0,0.0,United States || United States || United States
+16,56e10e73cd28a01900c674ed,371.48831598460674,3,1.0,1.0,1.0,1.0,infantry || infantry || infantry
+0,56e0c0c7231d4119001ac375,1467.6713608205318,3,1.0,1.0,1.0,1.0,Dane || Dane || Dane
+0,572ffabf04bcaa1900d76f9f,1467.6713608205318,3,1.0,0.0,0.0,0.0,Muslims || Muslims
+0,5730a0778ab72b1400f9c60e,1467.6713608205318,7,1.0,1.0,1.0,1.0,orientalism and tropicality || orientalism and tropicality || orientalism and tropicality || orientalism and tropicality || orientalism and tropicality.
+0,56e748a200c9c71400d76f38,1467.6713608205318,3,1.0,1.0,1.0,1.0,numeracy || numeracy || numeracy
+0,572fdb17b2c2fd1400568521,1467.6713608205318,9,0.0,0.0,0.15384615384615385,0.0,Mental Health (Care and Treatment) (Scotland) Act 2003 || Mental Health (Care and Treatment) (Scotland) Act 2003 || Mental Health (Care and Treatment) (Scotland) Act 2003
+0,5725e36f89a1e219009ac038,1467.6713608205318,3,0.0,1.0,1.0,1.0,Gemini || all-Gemini veteran || Gemini || all-Gemini veteran crew || Gemini
+0,5730ab288ab72b1400f9c657,1467.6713608205318,6,1.0,1.0,1.0,1.0,Albert C. Outler || Albert C. Outler
+0,572648ed5951b619008f6f04,1467.6713608205318,3,1.0,0.0,0.0,0.0,northwestern Russia || Russia || Russia
+0,5733a32bd058e614000b5f34,1467.6713608205318,3,1.0,1.0,1.0,1.0,twice || twice || twice
+0,57293f353f37b3190047819c,1467.6713608205318,9,1.0,1.0,1.0,1.0,does not faithfully summarize the full WGI report || understates the uncertainty associated with climate models || does not faithfully summarize the full WGI report
+0,56d6f2960d65d21400198289,1467.6713608205318,3,1.0,1.0,1.0,1.0,45 || 45 || 45
+0,5728e07e3acd2414000e00e9,1467.6713608205318,8,1.0,1.0,1.0,1.0,disobedience of laws || Non-revolutionary civil disobedience || Non-revolutionary civil disobedience || Non-revolutionary || cultural revolution
+0,5710e9f8a58dae1900cd6b33,1467.6713608205318,2,0.0,0.0,0.0,0.0,Spanish || Spanish || Spanish
+0,572fe1d404bcaa1900d76e3b,1467.6713608205318,9,1.0,0.0,0.8,1.0,"1,230 km || 1,230 km (760 mi) || 1,230 km || 1,230 km"
+0,56f88025aef237190062611e,1467.6713608205318,7,1.0,0.0,0.8571428571428571,1.0,early Lutheran hymnals || hymnals || early Lutheran hymnals
+0,57378b141c4567190057449f,1467.6713608205318,4,1.0,1.0,1.0,1.0,general relativity || general relativity || general relativity || general relativity
+0,571ce9bddd7acb1400e4c1a2,1467.6713608205318,12,1.0,0.0,0.11764705882352941,0.0,special training || special training || special training to ensure that ignition sources are minimized || special training || special training
+0,572847dd4b864d19001648bd,1467.6713608205318,5,1.0,1.0,1.0,1.0,Betty Meggers || Betty Meggers || Betty Meggers
+0,56f8ac579e9bad19000a02bc,1467.6713608205318,6,1.0,0.0,0.7499999999999999,1.0,"holds Luther accountable || Luther || one of the worst mistakes Luther made,"
+0,572750df5951b619008f882f,1467.6713608205318,6,1.0,0.0,0.8571428571428571,1.0,Education Service Contracting || Education Service Contracting || Education Service Contracting
+0,56e765ba00c9c71400d770a5,1467.6713608205318,8,1.0,1.0,1.0,1.0,interacting and working directly with students || more time interacting and working directly with students || interacting and working directly with students
+0,57264865dd62a815002e8064,1467.6713608205318,7,1.0,0.0,0.5714285714285715,1.0,very similar || very similar || very similar || very similar
+0,5733e5a14776f4190066145b,1467.6713608205318,5,1.0,1.0,1.0,1.0,1749 || 1749 || 1749 || 1749 || 1749
+0,56e1127bcd28a01900c67549,1467.6713608205318,7,1.0,0.0,0.0,0.0,Belgrade || Belgrade || Belgrade
+0,572973ccaf94a219006aa44a,1467.6713608205318,12,1.0,0.0,0.9473684210526316,1.0,infected cells seal themselves off and undergo programmed cell death || programmed cell death || infected cells seal themselves off and undergo programmed cell death
+0,572869b84b864d19001649b1,1467.6713608205318,2,1.0,1.0,1.0,1.0,"three, later four || four || three"
+0,56e11a16cd28a01900c675b8,1467.6713608205318,5,1.0,1.0,1.0,1.0,headwaiter || the headwaiter || the headwaiter
+0,5726afeb708984140094cdda,1467.6713608205318,5,1.0,0.0,0.6666666666666666,1.0,South Kensington || South Kensington || South Kensington
+0,5727f5622ca10214002d9a46,1467.6713608205318,6,0.0,0.0,0.16666666666666666,0.0,Doctor Who: More Than 30 Years in the TARDIS || Doctor Who: More Than 30 Years in the TARDIS || Doctor Who: More Than 30 Years in the TARDIS
+0,57266c015951b619008f7238,1467.6713608205318,9,1.0,0.0,0.6666666666666666,1.0,stratigraphic correlation || stratigraphic || stratigraphic || stratigraphic
+0,57332442d058e614000b5721,1467.6713608205318,7,1.0,1.0,1.0,1.0,belonging to Warsz || belonging to Warsz || belonging to Warsz
+0,5730cc2cb54a4f140068cc66,1467.6713608205318,3,1.0,1.0,1.0,1.0,one hundred || one hundred colleges and universities || around one hundred
+0,572a20816aef0514001552e8,1467.6713608205318,14,1.0,0.0,0.6666666666666667,0.0,when they improve society as a whole || when they improve society as a whole || when they improve society as a whole
+0,56f8507fa6d7ea1400e1754d,1467.6713608205318,6,0.0,0.0,0.0,0.0,God || God || God
+0,57299326af94a219006aa518,1467.6713608205318,3,1.0,1.0,1.0,1.0,hash tables || hash tables || hash tables and pseudorandom number generators || hash tables and pseudorandom number generators
+0,5726a00d708984140094cc28,1467.6713608205318,6,1.0,1.0,1.0,1.0,his sons and grandsons || sons and grandsons || his sons and grandsons.
+0,57302e45947a6a140053d22f,1467.6713608205318,20,1.0,0.0,0.0,0.0,7th century || the 7th century || 7th century
+0,57111992b654c5140001fb46,1467.6713608205318,4,1.0,1.0,1.0,1.0,Shoreditch || Shoreditch || Shoreditch
+0,56e0c2307aa994140058e6e0,1467.6713608205318,4,1.0,1.0,1.0,1.0,cholera || cholera || cholera
+0,572827fc3acd2414000df5bd,1467.6713608205318,6,0.0,0.0,0.0,0.0,females || females || females
+0,57273a465951b619008f8702,1467.6713608205318,7,1.0,0.0,0.5,0.0,"planning,[citation needed] design, and financing || planning,[citation needed] design, and financing || planning,[citation needed] design, and financing and continues until the project is built"
+0,56d7253b0d65d214001983d5,1467.6713608205318,5,1.0,1.0,1.0,1.0,Marlee Matlin || Marlee Matlin || Marlee Matlin
+0,56d6f2000d65d2140019827e,1467.6713608205318,5,1.0,1.0,1.0,1.0,1978 || 1978 || 1978
+0,5728ebcb3acd2414000e01d9,1467.6713608205318,7,1.0,1.0,1.0,1.0,whether or not to plead guilty || whether or not to plead guilty || whether or not to plead guilty || whether or not to plead guilty || whether or not to plead guilty. || whether or not to plead guilty.
+0,57269e8a5951b619008f77f8,1467.6713608205318,12,1.0,0.0,0.14285714285714285,0.0,a substantial portion of Central Asia and China || substantial portion of Central Asia and China || a substantial portion of Central Asia and China
+0,572fbfa504bcaa1900d76c77,1467.6713608205318,3,1.0,1.0,1.0,1.0,the Official Report || the Official Report || the Official Report
+0,571c9074dd7acb1400e4c102,1467.6713608205318,3,1.0,1.0,1.0,1.0,lung tissue || lung tissue || lung tissue || lung || lung tissue
+0,5730aeba069b531400832243,1467.6713608205318,2,1.0,1.0,1.0,1.0,conversion || conversion || conversion
+0,57335ddbd058e614000b5931,1467.6713608205318,10,1.0,0.0,0.7272727272727273,1.0,valleys || valleys and ground depressions || valleys
+0,572fe393947a6a140053cdbe,1467.6713608205318,5,1.0,1.0,1.0,1.0,canalisation projects || canalisation projects || from the river's natural course due to number of canalisation projects completed in the 19th and 20th century || canalisation projects || canalisation projects
+0,5727ec062ca10214002d99b8,1467.6713608205318,10,1.0,1.0,1.0,1.0,business is chronically understaffed || their business is chronically understaffed || chronically understaffed
+0,572650325951b619008f6fab,1467.6713608205318,5,1.0,1.0,1.0,1.0,congresses and presidents || congresses and presidents || congresses and presidents || congresses and presidents || congresses and presidents
+0,57283db6ff5b5019007d9fbd,1467.6713608205318,5,0.0,0.0,0.0,0.0,Chicago's physics department || Chicago's physics department || Chicago's physics department || Chicago's physics department
+0,56d99179dc89441400fdb570,1467.6713608205318,3,1.0,1.0,1.0,1.0,John Fox || John Fox || John Fox
+0,57267ca75951b619008f746b,1467.6713608205318,5,1.0,1.0,1.0,1.0,1948 || 1948 || 1948
+0,56f87e95aef237190062610c,1467.6713608205318,5,1.0,1.0,1.0,1.0,prayer for grace || grace || prayer for grace
+0,572fac17947a6a140053cb55,1467.6713608205318,8,1.0,1.0,1.0,1.0,Scotland Act 1998 || Scotland Act 1998 || Scotland Act
+0,57111380a58dae1900cd6bd6,1467.6713608205318,7,1.0,1.0,1.0,1.0,Jacques Lefevre || Jacques Lefevre || Jacques Lefevre
+0,5726bc505951b619008f7c7a,1467.6713608205318,5,1.0,1.0,1.0,1.0,2006 || 2006 || 2006
+0,573166ede6313a140071cef2,1467.6713608205318,4,1.0,1.0,1.0,1.0,Warszawa || Warszawa || Warszawa
+0,572989846aef051400154fc3,1467.6713608205318,6,1.0,0.0,0.888888888888889,1.0,exceeds any given number || exceeds any given number || exceeds any given number || exceeds any given number
+0,56d728a10d65d21400198413,1467.6713608205318,4,1.0,0.0,0.6666666666666666,1.0,18 || 18 || 22-yard
+0,56e7673a37bdd419002c3f55,1467.6713608205318,2,0.0,0.0,0.0,0.0,United States || United States || United States
+0,56e10e73cd28a01900c674ed,1467.6713608205318,3,1.0,1.0,1.0,1.0,infantry || infantry || infantry
